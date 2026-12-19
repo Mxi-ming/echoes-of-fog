@@ -112,9 +112,11 @@ export function App() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  // 自定义属性里的 url() 在构建后会相对 CSS 文件（assets/）解析，因此这里解析成页面绝对地址
+  const absUrl = (path: string) => new URL(assetUrl(path), document.baseURI).href;
   const style = {
-    "--grain-url": `url(${assetUrl("textures/grain.png")})`,
-    "--wash-url": `url(${assetUrl("textures/wash-stains.png")})`,
+    "--grain-url": `url("${absUrl("textures/grain.png")}")`,
+    "--wash-url": `url("${absUrl("textures/wash-stains.png")}")`,
   } as CSSProperties;
 
   return (
