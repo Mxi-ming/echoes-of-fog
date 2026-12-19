@@ -1,0 +1,434 @@
+{
+  "p03_lobby#2": {
+    "key": "p03_lobby#2",
+    "file": "audio/voices/p03_lobby__2.mp3",
+    "speaker": "张明",
+    "text": "我只管拍照，去哪你定。今晚来回只够两趟。",
+    "source": "第一夜 · 大厅",
+    "node": "p03_lobby",
+    "legacyOnly": true
+  },
+  "p03_lobby#3": {
+    "key": "p03_lobby#3",
+    "file": "audio/voices/p03_lobby__3.mp3",
+    "speaker": "张明",
+    "text": "又是三点。你怎么每回都站在这儿发呆？",
+    "source": "第一夜 · 大厅",
+    "node": "p03_lobby",
+    "legacyOnly": true
+  },
+  "p03_lobby#4": {
+    "key": "p03_lobby#4",
+    "file": "audio/voices/p03_lobby__4.mp3",
+    "speaker": "张明",
+    "text": "照片我拍完了。你就站在这儿等着，别再跟上来。",
+    "source": "第一夜 · 大厅",
+    "node": "p03_lobby",
+    "legacyOnly": true
+  },
+  "n1_counter#3": {
+    "key": "n1_counter#3",
+    "file": "audio/voices/n1_counter__3.mp3",
+    "speaker": "陈老师",
+    "text": "这么晚还进来？这地方马上要拆了，别在这儿乱逛。",
+    "source": "第一夜 · 借阅台",
+    "node": "n1_counter",
+    "legacyOnly": false
+  },
+  "n1_chen_fire#0": {
+    "key": "n1_chen_fire#0",
+    "file": "audio/voices/n1_chen_fire__0.mp3",
+    "speaker": "陈老师",
+    "text": "你说的是 1999 年？",
+    "source": "第一夜 · 借阅台（问火）",
+    "node": "n1_chen_fire",
+    "legacyOnly": false
+  },
+  "n1_chen_fire#2": {
+    "key": "n1_chen_fire#2",
+    "file": "audio/voices/n1_chen_fire__2.mp3",
+    "speaker": "陈老师",
+    "text": "备注那行字是调查组打的，不是我写的。墙上那张值班表也是他们钉的，跟我没关系。",
+    "source": "第一夜 · 借阅台（问火）",
+    "node": "n1_chen_fire",
+    "legacyOnly": false
+  },
+  "n1_chen_fire#3": {
+    "key": "n1_chen_fire#3",
+    "file": "audio/voices/n1_chen_fire__3.mp3",
+    "speaker": "陈老师",
+    "text": "你要写稿子，去写新馆。",
+    "source": "第一夜 · 借阅台（问火）",
+    "node": "n1_chen_fire",
+    "legacyOnly": false
+  },
+  "n1_chen_fire#4": {
+    "key": "n1_chen_fire#4",
+    "file": "audio/voices/n1_chen_fire__4.mp3",
+    "speaker": "陈老师",
+    "text": "这几句话，我跟你说过两遍了。",
+    "source": "第一夜 · 借阅台（问火）",
+    "node": "n1_chen_fire",
+    "legacyOnly": true
+  },
+  "n1_chen_key#0": {
+    "key": "n1_chen_key#0",
+    "file": "audio/voices/n1_chen_key__0.mp3",
+    "speaker": "陈老师",
+    "text": "那把钥匙本来在——",
+    "source": "第一夜 · 借阅台（问钥匙）",
+    "node": "n1_chen_key",
+    "legacyOnly": false
+  },
+  "n1_chen_key#2": {
+    "key": "n1_chen_key#2",
+    "file": "audio/voices/n1_chen_key__2.mp3",
+    "speaker": "陈老师",
+    "text": "99 年出事之后，值班室的钥匙就没人碰过。你要找，自己想办法。",
+    "source": "第一夜 · 借阅台（问钥匙）",
+    "node": "n1_chen_key",
+    "legacyOnly": false
+  },
+  "n1_corridor#3": {
+    "key": "n1_corridor#3",
+    "file": "audio/voices/n1_corridor__3.mp3",
+    "speaker": "张明",
+    "text": "等等，别动，我对焦。取景框里……划痕后头好像站着个人。",
+    "source": "第一夜 · 二楼走廊",
+    "node": "n1_corridor",
+    "legacyOnly": false
+  },
+  "n1_zhou#0": {
+    "key": "n1_zhou#0",
+    "file": "audio/voices/n1_zhou__0.mp3",
+    "speaker": "老周",
+    "text": "闭馆了。你不该来这里。",
+    "source": "第一夜 · 二楼走廊（初遇）",
+    "node": "n1_zhou",
+    "legacyOnly": false
+  },
+  "n1_zhou#1": {
+    "key": "n1_zhou#1",
+    "file": "audio/voices/n1_zhou__1.mp3",
+    "speaker": "老周",
+    "text": "又是你。这是第几回了。",
+    "source": "第一夜 · 二楼走廊（初遇）",
+    "node": "n1_zhou",
+    "legacyOnly": true
+  },
+  "n1_zhou#2": {
+    "key": "n1_zhou#2",
+    "file": "audio/voices/n1_zhou__2.mp3",
+    "speaker": "老周",
+    "text": "……你是从哪儿找到这个的。",
+    "source": "第一夜 · 二楼走廊（初遇）",
+    "node": "n1_zhou",
+    "legacyOnly": false
+  },
+  "n1_zhou_card#0": {
+    "key": "n1_zhou_card#0",
+    "file": "audio/voices/n1_zhou_card__0.mp3",
+    "speaker": "老周",
+    "text": "这张卡……我见过。",
+    "source": "第一夜 · 二楼走廊（借阅卡）",
+    "node": "n1_zhou_card",
+    "legacyOnly": false
+  },
+  "n1_zhou_card#1": {
+    "key": "n1_zhou_card#1",
+    "file": "audio/voices/n1_zhou_card__1.mp3",
+    "speaker": "老周",
+    "text": "99 年冬天，有个学生天天待到凌晨两点，管理员特意给她留门。",
+    "source": "第一夜 · 二楼走廊（借阅卡）",
+    "node": "n1_zhou_card",
+    "legacyOnly": false
+  },
+  "n1_zhou_angry#0": {
+    "key": "n1_zhou_angry#0",
+    "file": "audio/voices/n1_zhou_angry__0.mp3",
+    "speaker": "老周",
+    "text": "这个你不该问。",
+    "source": "第一夜 · 二楼走廊（追问）",
+    "node": "n1_zhou_angry",
+    "legacyOnly": false
+  },
+  "n1_zhou_angry#2": {
+    "key": "n1_zhou_angry#2",
+    "file": "audio/voices/n1_zhou_angry__2.mp3",
+    "speaker": "老周",
+    "text": "都第三回了，你还是这么急。",
+    "source": "第一夜 · 二楼走廊（追问）",
+    "node": "n1_zhou_angry",
+    "legacyOnly": true
+  },
+  "n1_stairs#3": {
+    "key": "n1_stairs#3",
+    "file": "audio/voices/n1_stairs__3.mp3",
+    "speaker": "老周",
+    "text": "记住今晚。",
+    "source": "第一夜 · 楼梯口",
+    "node": "n1_stairs",
+    "legacyOnly": true
+  },
+  "n2_floor3#3": {
+    "key": "n2_floor3#3",
+    "file": "audio/voices/n2_floor3__3.mp3",
+    "speaker": "张明",
+    "text": "今晚只进得去一边。你挑，我跟着。",
+    "source": "第二夜 · 三楼回廊",
+    "node": "n2_floor3",
+    "legacyOnly": true
+  },
+  "n2_floor3#4": {
+    "key": "n2_floor3#4",
+    "file": "audio/voices/n2_floor3__4.mp3",
+    "speaker": "张明",
+    "text": "你上一回挑的那扇门，怎么锁的我还记着。这回换哪一边？",
+    "source": "第二夜 · 三楼回廊",
+    "node": "n2_floor3",
+    "legacyOnly": true
+  },
+  "n2_archive#3": {
+    "key": "n2_archive#3",
+    "file": "audio/voices/n2_archive__3.mp3",
+    "speaker": "张明",
+    "text": "连母本都改过。这事不是一个学生做得到的。",
+    "source": "第二夜 · 档案室",
+    "node": "n2_archive",
+    "legacyOnly": false
+  },
+  "n2_chen#1": {
+    "key": "n2_chen#1",
+    "file": "audio/voices/n2_chen__1.mp3",
+    "speaker": "陈老师",
+    "text": "档案室夜里不开放。你手上这份，现在交给我。",
+    "source": "第二夜 · 档案室（陈老师）",
+    "node": "n2_chen",
+    "legacyOnly": false
+  },
+  "n2_chen#3": {
+    "key": "n2_chen#3",
+    "file": "audio/voices/n2_chen__3.mp3",
+    "speaker": "陈老师",
+    "text": "这份副本，不是给你看的。",
+    "source": "第二夜 · 档案室（陈老师）",
+    "node": "n2_chen",
+    "legacyOnly": false
+  },
+  "n2_chen_out#0": {
+    "key": "n2_chen_out#0",
+    "file": "audio/voices/n2_chen_out__0.mp3",
+    "speaker": "陈老师",
+    "text": "那年我还只是实习生。表是我打印的，但那行字不是我填的。",
+    "source": "第二夜 · 档案室（摊牌）",
+    "node": "n2_chen_out",
+    "legacyOnly": false
+  },
+  "n2_chen_out#2": {
+    "key": "n2_chen_out#2",
+    "file": "audio/voices/n2_chen_out__2.mp3",
+    "speaker": "陈老师",
+    "text": "你要写稿子，就写这栋楼。我留在档案室，那页纸我还能替你看住几天。",
+    "source": "第二夜 · 档案室（摊牌）",
+    "node": "n2_chen_out",
+    "legacyOnly": false
+  },
+  "n2_chen_out#3": {
+    "key": "n2_chen_out#3",
+    "file": "audio/voices/n2_chen_out__3.mp3",
+    "speaker": "陈老师",
+    "text": "签字这事，1999 年没人教过我。",
+    "source": "第二夜 · 档案室（摊牌）",
+    "node": "n2_chen_out",
+    "legacyOnly": false
+  },
+  "n2_basement#3": {
+    "key": "n2_basement#3",
+    "file": "audio/voices/n2_basement__3.mp3",
+    "speaker": "张明",
+    "text": "这张别拿去洗，直接收好。剩下半张也是证据。",
+    "source": "第二夜 · 地下室",
+    "node": "n2_basement",
+    "legacyOnly": false
+  },
+  "n2_chain#2": {
+    "key": "n2_chain#2",
+    "file": "audio/voices/n2_chain__2.mp3",
+    "speaker": "老周",
+    "text": "那道门，我从来没锁过。",
+    "source": "第二夜 · 配电房",
+    "node": "n2_chain",
+    "legacyOnly": false
+  },
+  "n2_chain#3": {
+    "key": "n2_chain#3",
+    "file": "audio/voices/n2_chain__3.mp3",
+    "speaker": "老周",
+    "text": "这地方每年都是这个水味。你又下来了。",
+    "source": "第二夜 · 配电房",
+    "node": "n2_chain",
+    "legacyOnly": true
+  },
+  "n2_chain_out#0": {
+    "key": "n2_chain_out#0",
+    "file": "audio/voices/n2_chain_out__0.mp3",
+    "speaker": "老周",
+    "text": "这一行，不是我写的。",
+    "source": "第二夜 · 配电房（再谈）",
+    "node": "n2_chain_out",
+    "legacyOnly": false
+  },
+  "n2_chain_out#2": {
+    "key": "n2_chain_out#2",
+    "file": "audio/voices/n2_chain_out__2.mp3",
+    "speaker": "老周",
+    "text": "那晚门是开着的。开着的门，我没走出去。",
+    "source": "第二夜 · 配电房（再谈）",
+    "node": "n2_chain_out",
+    "legacyOnly": false
+  },
+  "n2_stairs#5": {
+    "key": "n2_stairs#5",
+    "file": "audio/voices/n2_stairs__5.mp3",
+    "speaker": "老周",
+    "text": "明晚，别再来三楼。",
+    "source": "第二夜 · 02:00 回廊",
+    "node": "n2_stairs",
+    "legacyOnly": true
+  },
+  "n3_floor3#2": {
+    "key": "n3_floor3#2",
+    "file": "audio/voices/n3_floor3__2.mp3",
+    "speaker": "张明",
+    "text": "天台或是值班室，今晚只走得了一边。你挑，我跟着。",
+    "source": "第三夜 · 三楼回廊",
+    "node": "n3_floor3",
+    "legacyOnly": true
+  },
+  "n3_floor3#3": {
+    "key": "n3_floor3#3",
+    "file": "audio/voices/n3_floor3__3.mp3",
+    "speaker": "张明",
+    "text": "上一回你也站在这道栏杆边上，也只走了一边。",
+    "source": "第三夜 · 三楼回廊",
+    "node": "n3_floor3",
+    "legacyOnly": true
+  },
+  "n3_duty#3": {
+    "key": "n3_duty#3",
+    "file": "audio/voices/n3_duty__3.mp3",
+    "speaker": "张明",
+    "text": "值班室。门牌早就摘了，就剩门上这一张纸。拍一张就走，这扇门你别敲。",
+    "source": "第三夜 · 值班室门前",
+    "node": "n3_duty",
+    "legacyOnly": false
+  },
+  "n3_roof#3": {
+    "key": "n3_roof#3",
+    "file": "audio/voices/n3_roof__3.mp3",
+    "speaker": "张明",
+    "text": "箱盖上有一块干的地方，别处都湿了。不久前有人掀开过，又压回去。",
+    "source": "第三夜 · 天台",
+    "node": "n3_roof",
+    "legacyOnly": false
+  },
+  "n3_tape#1": {
+    "key": "n3_tape#1",
+    "file": "audio/voices/n3_tape__1.mp3",
+    "speaker": "林晚",
+    "text": "我不想把事情闹到翻案，我只求他名字旁边不要再留着那四个字。",
+    "source": "第三夜 · 天台录音",
+    "node": "n3_tape",
+    "legacyOnly": false
+  },
+  "n3_tape#4": {
+    "key": "n3_tape#4",
+    "file": "audio/voices/n3_tape__4.mp3",
+    "speaker": "老周",
+    "text": "那面墙搬过去以后，我再也没有走近过。",
+    "source": "第三夜 · 天台录音",
+    "node": "n3_tape",
+    "legacyOnly": false
+  },
+  "n3_zhou#1": {
+    "key": "n3_zhou#1",
+    "file": "audio/voices/n3_zhou__1.mp3",
+    "speaker": "老周",
+    "text": "九点半，我就回值班室躺下。起火是之后才发生的，我根本没有走到火场。",
+    "source": "第三夜 · 天台老周",
+    "node": "n3_zhou",
+    "legacyOnly": false
+  },
+  "n3_zhou#2": {
+    "key": "n3_zhou#2",
+    "file": "audio/voices/n3_zhou__2.mp3",
+    "speaker": "老周",
+    "text": "凌晨两点那个时间…… 是别人补上去的。那时候，我已经握不住笔了。",
+    "source": "第三夜 · 天台老周",
+    "node": "n3_zhou",
+    "legacyOnly": false
+  },
+  "n3_zhou#3": {
+    "key": "n3_zhou#3",
+    "file": "audio/voices/n3_zhou__3.mp3",
+    "speaker": "老周",
+    "text": "你每走一趟就少一段。是这座楼要拿走，不是我给的。我也少过。",
+    "source": "第三夜 · 天台老周",
+    "node": "n3_zhou",
+    "legacyOnly": false
+  },
+  "n3_zhou#4": {
+    "key": "n3_zhou#4",
+    "file": "audio/voices/n3_zhou__4.mp3",
+    "speaker": "老周",
+    "text": "你每回上来都站在这个位置，每回也都先问这一句。",
+    "source": "第三夜 · 天台老周",
+    "node": "n3_zhou",
+    "legacyOnly": true
+  },
+  "n3_zhou#5": {
+    "key": "n3_zhou#5",
+    "file": "audio/voices/n3_zhou__5.mp3",
+    "speaker": "老周",
+    "text": "昨天夜里那行字，是你替我念出来的。",
+    "source": "第三夜 · 天台老周",
+    "node": "n3_zhou",
+    "legacyOnly": true
+  },
+  "n3_door#5": {
+    "key": "n3_door#5",
+    "file": "audio/voices/n3_door__5.mp3",
+    "speaker": "老周",
+    "text": "明天上午九点，这里所有的东西都在推土机底下。",
+    "source": "第三夜 · 02:00 回廊",
+    "node": "n3_door",
+    "legacyOnly": false
+  },
+  "e3_rain#2": {
+    "key": "e3_rain#2",
+    "file": "audio/voices/e3_rain__2.mp3",
+    "speaker": "老周",
+    "text": "下回，别这么急。",
+    "source": "结局 · 又一个雨夜",
+    "node": "e3_rain",
+    "legacyOnly": false
+  },
+  "e2_rest#1": {
+    "key": "e2_rest#1",
+    "file": "audio/voices/e2_rest__1.mp3",
+    "speaker": "老周",
+    "text": "不是我的错，对不对。",
+    "source": "结局 · 安息",
+    "node": "e2_rest",
+    "legacyOnly": false
+  },
+  "e4_echo#2": {
+    "key": "e4_echo#2",
+    "file": "audio/voices/e4_echo__2.mp3",
+    "speaker": "老周",
+    "text": "名字念完了。那四个字，得你自己刮。",
+    "source": "结局 · 回声",
+    "node": "e4_echo",
+    "legacyOnly": false
+  }
+}

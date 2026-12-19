@@ -1,0 +1,34 @@
+{
+  "name": "echoes-of-fog",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "《雾屿回声》——改编自《校园怪谈之旧馆回响》的手绘点触悬疑解谜游戏",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5181",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4181",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node e2e/run.mjs",
+    "e2e:full": "node e2e/full-playthrough.mjs",
+    "e2e:hint": "node e2e/hint-audit.mjs",
+    "e2e:audio": "node e2e/audio-bgm.mjs",
+    "e2e:board": "node e2e/evidence-board-drag.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
